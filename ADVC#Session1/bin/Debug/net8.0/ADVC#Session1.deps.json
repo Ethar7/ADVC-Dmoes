@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ADVC#Session1/1.0.0": {
+        "runtime": {
+          "ADVC#Session1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ADVC#Session1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

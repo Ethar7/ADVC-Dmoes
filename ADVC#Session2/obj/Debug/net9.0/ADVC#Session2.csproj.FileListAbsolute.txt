@@ -1,0 +1,14 @@
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/bin/Debug/net9.0/ADVC#Session2
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/bin/Debug/net9.0/ADVC#Session2.deps.json
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/bin/Debug/net9.0/ADVC#Session2.runtimeconfig.json
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/bin/Debug/net9.0/ADVC#Session2.dll
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/bin/Debug/net9.0/ADVC#Session2.pdb
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/obj/Debug/net9.0/ADVC#Session2.GeneratedMSBuildEditorConfig.editorconfig
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/obj/Debug/net9.0/ADVC#Session2.AssemblyInfoInputs.cache
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/obj/Debug/net9.0/ADVC#Session2.AssemblyInfo.cs
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/obj/Debug/net9.0/ADVC#Session2.csproj.CoreCompileInputs.cache
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/obj/Debug/net9.0/ADVC#Session2.dll
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/obj/Debug/net9.0/refint/ADVC#Session2.dll
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/obj/Debug/net9.0/ADVC#Session2.pdb
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/obj/Debug/net9.0/ADVC#Session2.genruntimeconfig.cache
+/home/ethar/Desktop/ADVC#Dmoes/ADVC#Session2/obj/Debug/net9.0/ref/ADVC#Session2.dll
